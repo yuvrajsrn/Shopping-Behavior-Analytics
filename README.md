@@ -6,6 +6,8 @@ This thorough analysis dives into the shopping habits of 3,900 customers across 
 ## Key Links
 - **Dataset:** [Kaggle - Shopping Behavior Dataset](https://www.kaggle.com/datasets/saadaliyaseen/shopping-behaviour-dataset)
 - **Live Dashboard:** [Interact with the Power BI Report](https://1drv.ms/p/c/815308E06578113F/IQCoeHp3qShGRIzabmVAqtCZAfPaZapUVjQy8d99rLhDyHg?e=uLi2mP)
+### Screenshot (Dashboard)
+<img width="1149" height="654" alt="image" src="https://github.com/user-attachments/assets/e569a14d-5199-4885-a2ef-32fb90080ae1" />
 
 ---
 
